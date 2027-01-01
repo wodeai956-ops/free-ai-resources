@@ -16,7 +16,7 @@
 
 ### resources.json / resources.csv
 
-同一份免费资源清单的两种格式，共 644 条。字段：
+同一份免费资源清单的两种格式，共 839 条。字段：
 
 | 字段 | 说明 |
 | --- | --- |
@@ -33,7 +33,7 @@
 
 ### resets.json
 
-AI 额度重置事件数据集：`events` 100 条（字段：`date`、`platform`、`title`、`type`、`tier`、`scope`、`summary`、`quote`、`sourceName`、`sourceUrl`），`faqs` 为常见问题 5 条。
+AI 额度重置事件数据集：`events` 108 条（字段：`date`、`platform`、`title`、`type`、`tier`、`scope`、`summary`、`quote`、`sourceName`、`sourceUrl`），`faqs` 为常见问题 5 条。
 
 ## 使用说明
 

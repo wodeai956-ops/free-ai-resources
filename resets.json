@@ -1,6 +1,102 @@
 {
  "events": [
   {
+   "date": "2026-12-29",
+   "platform": "codex",
+   "title": "Codex 全局重置（连续第四天）",
+   "type": "global_reset",
+   "tier": "已确认",
+   "scope": "Codex 全部用户",
+   "summary": "官方确认落地：Codex 负责人 Tibo 北京时间 12 月 29 日 07:32 发帖，称将按剧本在太平洋时间 16:00 前再发一次重置，换算即北京时间 12 月 29 日 08:00 前。tiboreset.com 追踪站已把该帖列为最新一次全局重置（记录时间 12 月 28 日 23:32 UTC）；NodeSeek 当日 07:39 起多名用户反馈 GPT/Codex 额度已重置回满，与预告时限吻合。这是继 12 月 26 日、27 日、28 日之后连续第四天的全局重置，把符合条件账号的 Codex 额度一次回满，未用完额度不保留；实际到账请以各自账号用量页为准。",
+   "quote": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+   "sourceName": "@thsottiaux 在 X 发布的公开帖",
+   "sourceUrl": "https://x.com/thsottiaux/status/2137685978311720999"
+  },
+  {
+   "date": "2026-12-29",
+   "platform": "gemini",
+   "title": "Antigravity 再次为全部用户重置 Gemini 额度（年末）",
+   "type": "global_reset",
+   "tier": "已确认",
+   "scope": "Antigravity 全部用户",
+   "summary": "2026-12-29，Antigravity 再次为全部用户重置了 Gemini 额度，为年末使用 Neon 与 Helium 模型做最后冲刺。帖子为北京时间 12 月 29 日 05:11 发布，官方明确本次重置不改变各账号的每周刷新时间。NodeSeek 当日 05:13 起多名用户反馈周额度突然回满（有人显示 101%）相互印证；第三方监测站 agyresets.com 同步记录本次重置时间为 12 月 28 日 21:11 UTC（即北京时间 12 月 29 日 05:11），与官方帖时间一致。监测站仅作线索与时间交叉核对，结论以官方 X 原帖为准（原帖全文经 agyresets.com 保存页逐字核对）。",
+   "quote": "Resetting Gemini quota again for all Antigravity users without changing weekly refresh time! Want to give you all one final push with Neon and Helium for the end of the year! Once again, very thankful to all our users for building with us and trusting us 🙂",
+   "sourceName": "@_mohansolo 在 X 发布的公开帖",
+   "sourceUrl": "https://x.com/_mohansolo/status/2137657618319728735"
+  },
+  {
+   "date": "2026-12-28",
+   "platform": "codex",
+   "title": "Codex 全局重置（连续第三天）",
+   "type": "global_reset",
+   "tier": "已确认",
+   "scope": "Codex 全部用户",
+   "summary": "官方确认落地：tiboreset.com 追踪站记录本次全局重置时间为 12 月 28 日 00:02 UTC（北京时间 12 月 28 日 08:02）。这正是 Tibo 北京时间 12 月 27 日 09:21 发帖预告的那一次：他当时确认 27 日那次重置「有点卡、但已完成」，并预告「明天还有一次、太平洋时间 16:00 前落地」，换算即北京时间 12 月 28 日 08:00 前，与本次落地时间吻合。这是继 12 月 26 日、27 日之后连续第三天的全局重置，把符合条件账号的 Codex 额度一次回满，未用完额度不保留；NodeSeek 当日 08 时前后多名用户反馈 GPT/Codex 额度已重置，与上述时间相互印证。实际到账请以各自账号用量页为准。",
+   "quote": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+   "sourceName": "@thsottiaux 在 X 发布的公开帖",
+   "sourceUrl": "https://x.com/thsottiaux/status/2136995950824673692"
+  },
+  {
+   "date": "2026-12-27",
+   "platform": "codex",
+   "title": "Codex 全局重置（连续第二天）",
+   "type": "global_reset",
+   "tier": "已确认",
+   "scope": "Codex 全部用户",
+   "summary": "官方确认落地：Codex 负责人 Tibo 北京时间 12 月 27 日 06:21 发帖「It is time」，随后补充「Give it 15 mins, should be all set」；tiboreset.com 追踪站记录本次全局重置时间为 12 月 26 日 22:33 UTC（北京时间 12 月 27 日 06:33），在预告的太平洋时间 12 月 26 日 16:00（北京时间 12 月 27 日 08:00）时限之前。这是继 12 月 26 日那次之后连续第二天的全局重置，把符合条件账号的 Codex 额度一次回满，未用完额度不保留；实际到账请以各自账号用量页为准。",
+   "quote": "It is time",
+   "sourceName": "@thsottiaux 在 X 发布的公开帖",
+   "sourceUrl": "https://x.com/thsottiaux/status/2136950463580999714"
+  },
+  {
+   "date": "2026-12-26",
+   "platform": "codex",
+   "title": "Codex 全局重置",
+   "type": "global_reset",
+   "tier": "已确认",
+   "scope": "Codex 全部用户",
+   "summary": "官方确认落地：tiboreset.com 追踪站记录本次全局重置时间为 12 月 25 日 22:49 UTC（北京时间 12 月 26 日 06:49）。Tibo 同一时间发帖「Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays.」确认重置已基本传播完成；NodeSeek 07:00 前后多名用户反馈 GPT/Codex 额度已重置，与上述时间相互印证。全局重置把符合条件账号的 Codex 额度一次回满，未用完额度不保留；实际到账请以各自账号用量页为准。该帖同时预告第二次重置将于太平洋时间 12 月 26 日 16:00 前落地（北京时间 12 月 27 日 08:00 前），本站已另立预告条目。",
+   "quote": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+   "sourceName": "@thsottiaux 在 X 发布的公开帖",
+   "sourceUrl": "https://x.com/thsottiaux/status/2136547424890200433"
+  },
+  {
+   "date": "2026-12-25",
+   "platform": "gemini",
+   "title": "Antigravity 为全部用户重置 Gemini 额度（圣诞）",
+   "type": "global_reset",
+   "tier": "已确认",
+   "scope": "Antigravity 全部用户",
+   "summary": "2026-12-25，Antigravity 为全部用户重置了 Gemini 额度（圣诞礼物）。帖子为北京时间 12 月 25 日 06:51 发布；官方同时说明重置机制已调整：各账号原定的每周刷新时间保持不变，重置只会带来正向增加。与 NodeSeek 当日 06:52 起多名用户反馈额度回满相互印证；第三方监测站 agyresets.com 同步记录本次重置时间为 12 月 24 日 22:51 UTC（即北京时间 12 月 25 日 06:51），与官方帖时间一致。监测站仅作线索与时间交叉核对，结论以官方 X 原帖为准（原帖全文经 agyresets.com 保存页逐字核对；X syndication 通道本次返回 Forbidden 未能直读）。",
+   "quote": "Santa is in town with gifts, resetting Gemini quota on Antigravity🎅 We’ve changed the reset system so your weekly refresh time is unchanged. So if your quota was supposed to reset in a couple days, it still will. Resets should only be positive 🙂 Happy holidays everyone ❤️",
+   "sourceName": "@_mohansolo 在 X 发布的公开帖",
+   "sourceUrl": "https://x.com/_mohansolo/status/2136233307503525904"
+  },
+  {
+   "date": "2026-12-20",
+   "platform": "codex",
+   "title": "Codex 全局重置",
+   "type": "global_reset",
+   "tier": "已确认",
+   "scope": "Codex 全部用户",
+   "summary": "官方确认落地：tiboreset.com 追踪站记录本次全局重置时间为 12 月 19 日 21:56 UTC（北京时间 12 月 20 日 05:56），比 Tibo 预告的北京时间 12 月 20 日 08:00 截止提前约 2 小时，追踪站将其链回 Tibo 的预告原帖。Tibo 北京时间 12 月 20 日 06:21 又发帖「Back to 100%. What will you do this weekend?」佐证额度已回满；NodeSeek 06:00 前后多名用户反馈 GPT/Codex 额度重置，与上述时间相互印证。全局重置把符合条件账号的 Codex 额度一次回满，未用完额度不保留；实际到账请以各自账号用量页为准。",
+   "quote": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+   "sourceName": "@thsottiaux 在 X 发布的公开帖",
+   "sourceUrl": "https://x.com/thsottiaux/status/2134162240869916889"
+  },
+  {
+   "date": "2026-12-19",
+   "platform": "codex",
+   "title": "Codex 预告再次全局重置：太平洋时间 12 月 19 日 16:00 前落地（已于 12 月 20 日落地）",
+   "type": "signal",
+   "tier": "已落地",
+   "scope": "Codex 全部用户",
+   "summary": "官方预告（已落地）：Codex 负责人 Tibo 北京时间 12 月 19 日 13:41 发帖宣布，Codex 全局重置将于太平洋时间 12 月 19 日 16:00 前落地（北京时间 12 月 20 日 08:00 前）。帖子原文经 tiboreset.com 追踪站逐字核对，本次已于北京时间 12 月 20 日 05:56 实际落地（见本站同日「Codex 全局重置」已确认条目）；上一次全局重置为 12 月 12 日。NodeSeek 帖仅作线索，结论以官方 X 原帖为准。全局重置已把符合条件账号的 Codex 额度一次回满，未用完额度不保留；实际到账请以各自账号用量页为准。",
+   "quote": "OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+   "sourceName": "@thsottiaux 在 X 发布的公开帖",
+   "sourceUrl": "https://x.com/thsottiaux/status/2134162240869916889"
+  },
+  {
    "date": "2026-12-12",
    "platform": "codex",
    "title": "Codex 全局重置",
@@ -188,7 +284,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布向符合条件的账户发放可储存的重置（重置卡），覆盖范围：见官方原帖；重置卡需自行兑换使用。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2116692529970311254"
   },
@@ -212,7 +308,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2114588174249071102"
   },
@@ -224,7 +320,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2114237083652882932"
   },
@@ -236,7 +332,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2113492502355562875"
   },
@@ -248,7 +344,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2113162413008884099"
   },
@@ -260,7 +356,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2112432076767289678"
   },
@@ -272,7 +368,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2111566005684289735"
   },
@@ -284,7 +380,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2110618732666257557"
   },
@@ -296,7 +392,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2109873287853707513"
   },
@@ -308,7 +404,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2109132167112782291"
   },
@@ -320,7 +416,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布向符合条件的账户发放可储存的重置（重置卡），覆盖范围：全部用户；重置卡需自行兑换使用。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2108040921044639779"
   },
@@ -332,7 +428,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2107676072871600470"
   },
@@ -344,7 +440,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2106131810921136451"
   },
@@ -356,7 +452,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布向符合条件的账户发放可储存的重置（重置卡），覆盖范围：见官方原帖；重置卡需自行兑换使用。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2105120226027450685"
   },
@@ -368,7 +464,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2103911959544610829"
   },
@@ -380,7 +476,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布向符合条件的账户发放可储存的重置（重置卡），覆盖范围：见官方原帖；重置卡需自行兑换使用。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2102463847714247142"
   },
@@ -392,7 +488,7 @@
    "tier": "已确认",
    "scope": "Pro / Max / Team",
    "summary": "官方宣布随 Opus 5.5 上线向 Pro / Max / Team 用户发放可储存的重置（重置卡），需在 2026 年 10 月 22 日前自行兑换使用。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2102438800836489554"
   },
@@ -404,7 +500,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2098685367058612394"
   },
@@ -416,7 +512,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2097174560412246215"
   },
@@ -428,7 +524,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布向符合条件的账户发放可储存的重置（重置卡），覆盖范围：见官方原帖；重置卡需自行兑换使用。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2096035437299237298"
   },
@@ -440,7 +536,7 @@
    "tier": "已确认",
    "scope": "Max 套餐",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：Max 套餐。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 团队 X 账号 @lydiahallie",
    "sourceUrl": "https://x.com/lydiahallie/status/2095967323412930677"
   },
@@ -452,7 +548,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布向符合条件的账户发放可储存的重置（重置卡），覆盖范围：见官方原帖；重置卡需自行兑换使用。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2095651088502591861"
   },
@@ -464,7 +560,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2094856679250919746"
   },
@@ -476,7 +572,7 @@
    "tier": "已确认",
    "scope": "全部付费用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部付费用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2094251180121854309"
   },
@@ -488,7 +584,7 @@
    "tier": "已确认",
    "scope": "全部付费用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部付费用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2093801758665715784"
   },
@@ -500,7 +596,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2093014447833116908"
   },
@@ -512,7 +608,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2092311059197808936"
   },
@@ -524,7 +620,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2091688655828246890"
   },
@@ -536,7 +632,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布向符合条件的账户发放可储存的重置（重置卡），覆盖范围：见官方原帖；重置卡需自行兑换使用。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2090766694897619318"
   },
@@ -548,7 +644,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2087706104814023111"
   },
@@ -560,7 +656,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2086972802457063486"
   },
@@ -572,7 +668,7 @@
    "tier": "已确认",
    "scope": "全部付费用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部付费用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2086188036493344823"
   },
@@ -584,7 +680,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2083395449814229287"
   },
@@ -596,7 +692,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2082317452755751098"
   },
@@ -608,7 +704,7 @@
    "tier": "已确认",
    "scope": "全部付费用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部付费用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2081940052154933696"
   },
@@ -620,7 +716,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2081096447718723984"
   },
@@ -632,7 +728,7 @@
    "tier": "已确认",
    "scope": "全部付费用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部付费用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2079609157934886975"
   },
@@ -644,7 +740,7 @@
    "tier": "已确认",
    "scope": "全部付费用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部付费用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2078320950488297917"
   },
@@ -656,7 +752,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2077607697487188198"
   },
@@ -668,7 +764,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2077603834453770467"
   },
@@ -680,7 +776,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2077114635308986427"
   },
@@ -692,7 +788,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2076735790567338203"
   },
@@ -704,7 +800,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2076418567143408112"
   },
@@ -716,7 +812,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2075820987833274448"
   },
@@ -728,7 +824,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2075641131002700120"
   },
@@ -740,7 +836,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2075330198887940337"
   },
@@ -752,7 +848,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2075279141352706215"
   },
@@ -764,7 +860,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2072429181565288665"
   },
@@ -776,7 +872,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2071740419030053227"
   },
@@ -788,7 +884,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2071381664853319742"
   },
@@ -800,7 +896,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2070653282440405046"
   },
@@ -812,7 +908,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2068122937308426676"
   },
@@ -824,7 +920,7 @@
    "tier": "已确认",
    "scope": "受影响用户",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：受影响用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2067802163498352929"
   },
@@ -836,7 +932,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2067399435009622521"
   },
@@ -848,7 +944,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2065621176735646006"
   },
@@ -860,7 +956,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2064464557951852643"
   },
@@ -872,7 +968,7 @@
    "tier": "已确认",
    "scope": "全部付费用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部付费用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2062329981548802523"
   },
@@ -884,7 +980,7 @@
    "tier": "已确认",
    "scope": "Pro / Max 套餐",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：Pro / Max 套餐。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2061501787769893055"
   },
@@ -896,7 +992,7 @@
    "tier": "已确认",
    "scope": "全部付费用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部付费用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2061106703446450392"
   },
@@ -908,7 +1004,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2058280452851638313"
   },
@@ -932,7 +1028,7 @@
    "tier": "已确认",
    "scope": "全部付费用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部付费用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2055707616605835333"
   },
@@ -944,7 +1040,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2055347539923308703"
   },
@@ -956,7 +1052,7 @@
    "tier": "已确认",
    "scope": "全部付费用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部付费用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2048997818673537399"
   },
@@ -968,7 +1064,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2047371123185287223"
   },
@@ -980,7 +1076,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2046367145588916687"
   },
@@ -992,7 +1088,7 @@
    "tier": "已确认",
    "scope": "全部套餐",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部套餐。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2044943514832871564"
   },
@@ -1004,7 +1100,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Claude 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Claude 官方 X 账号 @ClaudeDevs",
    "sourceUrl": "https://x.com/ClaudeDevs/status/2044868953206612154"
   },
@@ -1016,7 +1112,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2042299371602264319"
   },
@@ -1028,7 +1124,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2041655710346572085"
   },
@@ -1040,7 +1136,7 @@
    "tier": "已确认",
    "scope": "全部套餐",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部套餐。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2039248564967424483"
   },
@@ -1052,7 +1148,7 @@
    "tier": "已确认",
    "scope": "全部套餐",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部套餐。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2037346989244096581"
   },
@@ -1064,7 +1160,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2031605592352313567"
   },
@@ -1076,7 +1172,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2031216405266481489"
   },
@@ -1088,7 +1184,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2030474136024400173"
   },
@@ -1100,7 +1196,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2029308599835738218"
   },
@@ -1112,7 +1208,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2028649088594436225"
   },
@@ -1124,7 +1220,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2004100061933064395"
   },
@@ -1136,7 +1232,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2002137269134819610"
   },
@@ -1148,7 +1244,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/2001114683047317723"
   },
@@ -1160,7 +1256,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/1995988609896513743"
   },
@@ -1172,7 +1268,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/1992370994028388670"
   },
@@ -1184,7 +1280,7 @@
    "tier": "已确认",
    "scope": "见官方原帖",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：见官方原帖。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/1986166501435711936"
   },
@@ -1196,7 +1292,7 @@
    "tier": "已确认",
    "scope": "全部用户",
    "summary": "官方宣布 Codex 全局额度重置，覆盖范围：全部用户。详情见官方原帖。",
-   "quote": "",
+   "quote": null,
    "sourceName": "Codex 官方 X 账号 @thsottiaux",
    "sourceUrl": "https://x.com/thsottiaux/status/1968163721034994139"
   }
